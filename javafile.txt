@@ -1,0 +1,6 @@
+public class JavaCalculator{
+public static void main(string[]args)
+system.output.println(a=5,b=6)
+system.output.println(c)
+system.output.println(a+b=c,a-b=c,a*b=c)
+}
